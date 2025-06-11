@@ -1,0 +1,2 @@
+Welcome to the 3D-Mesh-Reconstruction wiki!
+A pipeline that reconstructs watertight 3D meshes from a set of calibrated RGB images using modern CV and geometry techniques.
