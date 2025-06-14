@@ -33,14 +33,13 @@ This post walks through how I set up a hybrid C++/Python pipeline for 3D reconst
 I used `vcpkg` to build COLMAP from source with CUDA and OpenGL enabled.
 
 ```bash
-# Install dependencies
-vcpkg install boost opengl glew freeimage ceres[cuda] --triplet x64-windows
+# Install vcpkg
+git clone https://github.com/microsoft/vcpkg
+cd vcpkg
+.\bootstrap-vcpkg.bat
+.\vcpkg install colmap[cuda,tests]:x64-windows
 
-# Build COLMAP
-cd colmap
-cmake -DCMAKE_TOOLCHAIN_FILE=<vcpkg-path>/scripts/buildsystems/vcpkg.cmake -DWITH_CUDA=ON ..
-cmake --build . --config Release
-```
+More information can be found at https://colmap.github.io/install.html
 
 COLMAP is run via subprocesses in Python to keep the GPU-accelerated MVS backend and avoid pycolmap's limitations on Windows.
 
