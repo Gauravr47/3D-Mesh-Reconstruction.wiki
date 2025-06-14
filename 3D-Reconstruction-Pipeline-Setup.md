@@ -56,6 +56,9 @@ conda install pytorch torchvision pytorch-cuda=11.8 -c pytorch -c nvidia -y
 
 # Visualization & geometry tools
 pip install open3d pycolmap matplotlib numpy tqdm
+
+# NeRF Studio
+pip install nerfstudio
 ```
 
 Note: Open3D and pycolmap install cleanly on Windows via pip. Pycolmap is CPU-only here, so COLMAP C++ remains the primary reconstruction engine.
