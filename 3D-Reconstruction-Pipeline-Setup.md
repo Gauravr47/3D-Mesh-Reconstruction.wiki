@@ -42,7 +42,6 @@ cd vcpkg
 More information can be found at https://colmap.github.io/install.html
 
 COLMAP is run via subprocesses in Python to keep the GPU-accelerated MVS backend and avoid pycolmap's limitations on Windows.
-
 ---
 
 ## 🐍 Python Environment (conda + pip)
